@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:22:26.679Z",
+  "generatedAt": "2026-11-29T10:37:48.191Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -561,7 +561,7 @@
           "id": "passing-yards-non-qb",
           "label": "Passing Yards (Non-QB)",
           "section": "position",
-          "count": 34,
+          "count": 35,
           "available": true
         },
         {
@@ -575,7 +575,7 @@
           "id": "passing-td-non-qb",
           "label": "Passing TD (Non-QB)",
           "section": "position",
-          "count": 14,
+          "count": 15,
           "available": true
         },
         {
@@ -617,7 +617,7 @@
           "id": "rushing-td-wr",
           "label": "Rushing TD (WR)",
           "section": "position",
-          "count": 24,
+          "count": 25,
           "available": true
         },
         {

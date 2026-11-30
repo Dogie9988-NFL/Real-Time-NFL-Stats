@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T01:59:43.141Z",
+  "generatedAt": "2026-11-30T07:56:13.652Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -114,14 +114,14 @@
           "id": "kick-return-td",
           "label": "Kick Return Touchdowns",
           "section": "overall",
-          "count": 2,
+          "count": 3,
           "available": true
         },
         {
           "id": "punt-return-td",
           "label": "Punt Return Touchdowns",
           "section": "overall",
-          "count": 1,
+          "count": 2,
           "available": true
         },
         {
@@ -184,14 +184,14 @@
           "id": "rushing-td-qb",
           "label": "Rushing TD (QB)",
           "section": "position",
-          "count": 30,
+          "count": 33,
           "available": true
         },
         {
           "id": "rushing-td-wr",
           "label": "Rushing TD (WR)",
           "section": "position",
-          "count": 6,
+          "count": 7,
           "available": true
         },
         {
@@ -303,7 +303,7 @@
           "id": "interceptions-lb",
           "label": "Interceptions (LB)",
           "section": "position",
-          "count": 46,
+          "count": 47,
           "available": true
         },
         {
@@ -373,7 +373,7 @@
           "id": "forced-fumbles-edge",
           "label": "Forced Fumbles (Edge)",
           "section": "position",
-          "count": 20,
+          "count": 21,
           "available": true
         },
         {
@@ -394,28 +394,28 @@
           "id": "fumbles-recovered-dt",
           "label": "Fumbles Recovered (DT)",
           "section": "position",
-          "count": 21,
+          "count": 22,
           "available": true
         },
         {
           "id": "fumbles-recovered-edge",
           "label": "Fumbles Recovered (Edge)",
           "section": "position",
-          "count": 8,
+          "count": 9,
           "available": true
         },
         {
           "id": "fumbles-recovered-lb",
           "label": "Fumbles Recovered (LB)",
           "section": "position",
-          "count": 47,
+          "count": 48,
           "available": true
         },
         {
           "id": "fumbles-recovered-db",
           "label": "Fumbles Recovered (DB)",
           "section": "position",
-          "count": 47,
+          "count": 50,
           "available": true
         },
         {

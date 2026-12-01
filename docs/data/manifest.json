@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:32:58.618Z",
+  "generatedAt": "2026-12-01T09:45:24.341Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -394,21 +394,21 @@
           "id": "fumbles-recovered-dt",
           "label": "Fumbles Recovered (DT)",
           "section": "position",
-          "count": 22,
+          "count": 25,
           "available": true
         },
         {
           "id": "fumbles-recovered-edge",
           "label": "Fumbles Recovered (Edge)",
           "section": "position",
-          "count": 9,
+          "count": 15,
           "available": true
         },
         {
           "id": "fumbles-recovered-lb",
           "label": "Fumbles Recovered (LB)",
           "section": "position",
-          "count": 48,
+          "count": 50,
           "available": true
         },
         {

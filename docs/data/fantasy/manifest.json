@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T04:44:16.477Z",
+  "generatedAt": "2026-12-04T06:59:14.043Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -39,7 +39,7 @@
         {
           "id": "k",
           "label": "All Kicker",
-          "count": 37
+          "count": 38
         }
       ]
     },

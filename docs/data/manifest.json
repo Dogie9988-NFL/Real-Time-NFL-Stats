@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T03:53:09.142Z",
+  "generatedAt": "2026-12-05T10:53:18.341Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -659,7 +659,7 @@
           "id": "receiving-yards-other",
           "label": "Receiving Yards (Non WR/RB/TE)",
           "section": "position",
-          "count": 38,
+          "count": 39,
           "available": true
         },
         {

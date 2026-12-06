@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T20:59:45.130Z",
+  "generatedAt": "2026-12-06T01:46:06.972Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -547,7 +547,7 @@
           "id": "punt-return-td",
           "label": "Punt Return Touchdowns",
           "section": "overall",
-          "count": 27,
+          "count": 28,
           "available": true
         },
         {

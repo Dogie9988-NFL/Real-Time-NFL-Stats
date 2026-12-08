@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:17:30.732Z",
+  "generatedAt": "2026-12-08T07:54:26.506Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -170,7 +170,7 @@
           "id": "rushing-yards-te",
           "label": "Rushing Yards (TE)",
           "section": "position",
-          "count": 18,
+          "count": 19,
           "available": true
         },
         {
@@ -303,7 +303,7 @@
           "id": "interceptions-lb",
           "label": "Interceptions (LB)",
           "section": "position",
-          "count": 49,
+          "count": 50,
           "available": true
         },
         {

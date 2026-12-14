@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T15:48:17.160Z",
+  "generatedAt": "2026-12-14T20:04:31.870Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -114,7 +114,7 @@
           "id": "kick-return-td",
           "label": "Kick Return Touchdowns",
           "section": "overall",
-          "count": 3,
+          "count": 4,
           "available": true
         },
         {
@@ -135,7 +135,7 @@
           "id": "passing-yards-non-qb",
           "label": "Passing Yards (Non-QB)",
           "section": "position",
-          "count": 8,
+          "count": 10,
           "available": true
         },
         {
@@ -184,14 +184,14 @@
           "id": "rushing-td-qb",
           "label": "Rushing TD (QB)",
           "section": "position",
-          "count": 34,
+          "count": 35,
           "available": true
         },
         {
           "id": "rushing-td-wr",
           "label": "Rushing TD (WR)",
           "section": "position",
-          "count": 7,
+          "count": 8,
           "available": true
         },
         {
@@ -233,7 +233,7 @@
           "id": "receiving-yards-other",
           "label": "Receiving Yards (Non WR/RB/TE)",
           "section": "position",
-          "count": 15,
+          "count": 16,
           "available": true
         },
         {
@@ -247,7 +247,7 @@
           "id": "receiving-td-rb",
           "label": "Receiving TD (RB)",
           "section": "position",
-          "count": 36,
+          "count": 40,
           "available": true
         },
         {
@@ -373,7 +373,7 @@
           "id": "forced-fumbles-edge",
           "label": "Forced Fumbles (Edge)",
           "section": "position",
-          "count": 22,
+          "count": 21,
           "available": true
         },
         {
@@ -401,14 +401,14 @@
           "id": "fumbles-recovered-edge",
           "label": "Fumbles Recovered (Edge)",
           "section": "position",
-          "count": 10,
+          "count": 12,
           "available": true
         },
         {
           "id": "fumbles-recovered-lb",
           "label": "Fumbles Recovered (LB)",
           "section": "position",
-          "count": 50,
+          "count": 46,
           "available": true
         },
         {

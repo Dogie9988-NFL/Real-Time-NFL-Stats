@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:47:23.278Z",
+  "generatedAt": "2026-12-15T14:57:21.384Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -310,7 +310,7 @@
           "id": "interceptions-other",
           "label": "Interceptions (Non LB/DB)",
           "section": "position",
-          "count": 6,
+          "count": 7,
           "available": true
         },
         {
@@ -373,7 +373,7 @@
           "id": "forced-fumbles-edge",
           "label": "Forced Fumbles (Edge)",
           "section": "position",
-          "count": 21,
+          "count": 22,
           "available": true
         },
         {
@@ -408,7 +408,7 @@
           "id": "fumbles-recovered-lb",
           "label": "Fumbles Recovered (LB)",
           "section": "position",
-          "count": 46,
+          "count": 47,
           "available": true
         },
         {

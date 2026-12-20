@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:34:32.086Z",
+  "generatedAt": "2026-12-20T06:59:21.335Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -233,7 +233,7 @@
           "id": "receiving-yards-other",
           "label": "Receiving Yards (Non WR/RB/TE)",
           "section": "position",
-          "count": 16,
+          "count": 17,
           "available": true
         },
         {
@@ -366,14 +366,14 @@
           "id": "forced-fumbles-dt",
           "label": "Forced Fumbles (DT)",
           "section": "position",
-          "count": 28,
+          "count": 20,
           "available": true
         },
         {
           "id": "forced-fumbles-edge",
           "label": "Forced Fumbles (Edge)",
           "section": "position",
-          "count": 29,
+          "count": 21,
           "available": true
         },
         {

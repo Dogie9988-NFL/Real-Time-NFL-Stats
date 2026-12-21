@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T02:18:37.133Z",
+  "generatedAt": "2026-12-21T05:01:29.093Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -135,7 +135,7 @@
           "id": "passing-yards-non-qb",
           "label": "Passing Yards (Non-QB)",
           "section": "position",
-          "count": 10,
+          "count": 11,
           "available": true
         },
         {
@@ -184,14 +184,14 @@
           "id": "rushing-td-qb",
           "label": "Rushing TD (QB)",
           "section": "position",
-          "count": 35,
+          "count": 36,
           "available": true
         },
         {
           "id": "rushing-td-wr",
           "label": "Rushing TD (WR)",
           "section": "position",
-          "count": 8,
+          "count": 9,
           "available": true
         },
         {
@@ -247,7 +247,7 @@
           "id": "receiving-td-rb",
           "label": "Receiving TD (RB)",
           "section": "position",
-          "count": 40,
+          "count": 41,
           "available": true
         },
         {
@@ -310,7 +310,7 @@
           "id": "interceptions-other",
           "label": "Interceptions (Non LB/DB)",
           "section": "position",
-          "count": 7,
+          "count": 8,
           "available": true
         },
         {
@@ -401,14 +401,14 @@
           "id": "fumbles-recovered-edge",
           "label": "Fumbles Recovered (Edge)",
           "section": "position",
-          "count": 13,
+          "count": 14,
           "available": true
         },
         {
           "id": "fumbles-recovered-lb",
           "label": "Fumbles Recovered (LB)",
           "section": "position",
-          "count": 47,
+          "count": 48,
           "available": true
         },
         {

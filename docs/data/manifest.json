@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:19:12.903Z",
+  "generatedAt": "2026-12-26T05:44:28.174Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -135,7 +135,7 @@
           "id": "passing-yards-non-qb",
           "label": "Passing Yards (Non-QB)",
           "section": "position",
-          "count": 11,
+          "count": 12,
           "available": true
         },
         {
@@ -373,7 +373,7 @@
           "id": "forced-fumbles-edge",
           "label": "Forced Fumbles (Edge)",
           "section": "position",
-          "count": 21,
+          "count": 22,
           "available": true
         },
         {
@@ -394,21 +394,21 @@
           "id": "fumbles-recovered-dt",
           "label": "Fumbles Recovered (DT)",
           "section": "position",
-          "count": 27,
+          "count": 22,
           "available": true
         },
         {
           "id": "fumbles-recovered-edge",
           "label": "Fumbles Recovered (Edge)",
           "section": "position",
-          "count": 20,
+          "count": 14,
           "available": true
         },
         {
           "id": "fumbles-recovered-lb",
           "label": "Fumbles Recovered (LB)",
           "section": "position",
-          "count": 50,
+          "count": 48,
           "available": true
         },
         {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:58:38.156Z",
+  "generatedAt": "2026-12-27T06:34:42.772Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -170,7 +170,7 @@
           "id": "rushing-yards-te",
           "label": "Rushing Yards (TE)",
           "section": "position",
-          "count": 19,
+          "count": 20,
           "available": true
         },
         {
@@ -373,7 +373,7 @@
           "id": "forced-fumbles-edge",
           "label": "Forced Fumbles (Edge)",
           "section": "position",
-          "count": 22,
+          "count": 23,
           "available": true
         },
         {
@@ -394,7 +394,7 @@
           "id": "fumbles-recovered-dt",
           "label": "Fumbles Recovered (DT)",
           "section": "position",
-          "count": 22,
+          "count": 23,
           "available": true
         },
         {

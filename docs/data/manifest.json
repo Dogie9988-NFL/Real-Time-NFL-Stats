@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T02:55:23.522Z",
+  "generatedAt": "2026-12-28T10:05:54.905Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -170,7 +170,7 @@
           "id": "rushing-yards-te",
           "label": "Rushing Yards (TE)",
           "section": "position",
-          "count": 20,
+          "count": 21,
           "available": true
         },
         {
@@ -184,7 +184,7 @@
           "id": "rushing-td-qb",
           "label": "Rushing TD (QB)",
           "section": "position",
-          "count": 36,
+          "count": 37,
           "available": true
         },
         {
@@ -233,7 +233,7 @@
           "id": "receiving-yards-other",
           "label": "Receiving Yards (Non WR/RB/TE)",
           "section": "position",
-          "count": 17,
+          "count": 18,
           "available": true
         },
         {
@@ -247,7 +247,7 @@
           "id": "receiving-td-rb",
           "label": "Receiving TD (RB)",
           "section": "position",
-          "count": 41,
+          "count": 42,
           "available": true
         },
         {
@@ -310,7 +310,7 @@
           "id": "interceptions-other",
           "label": "Interceptions (Non LB/DB)",
           "section": "position",
-          "count": 8,
+          "count": 9,
           "available": true
         },
         {
@@ -373,7 +373,7 @@
           "id": "forced-fumbles-edge",
           "label": "Forced Fumbles (Edge)",
           "section": "position",
-          "count": 23,
+          "count": 24,
           "available": true
         },
         {

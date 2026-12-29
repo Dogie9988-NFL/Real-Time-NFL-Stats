@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:41:47.662Z",
+  "generatedAt": "2026-12-29T11:20:12.458Z",
   "leagues": {
     "nfl": {
       "season": 2026,
@@ -366,7 +366,7 @@
           "id": "forced-fumbles-dt",
           "label": "Forced Fumbles (DT)",
           "section": "position",
-          "count": 20,
+          "count": 21,
           "available": true
         },
         {
@@ -408,7 +408,7 @@
           "id": "fumbles-recovered-lb",
           "label": "Fumbles Recovered (LB)",
           "section": "position",
-          "count": 48,
+          "count": 50,
           "available": true
         },
         {
